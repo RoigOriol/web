@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "work": "Treball",
+    "editorial": "Editorial",
+    "about": "Sobre mi",
+    "contact": "Contacte",
+    "home": "Inici"
+  },
+  "hero": {
+    "role": "Disseny Editorial · Frontend",
+    "location": "Barcelona",
+    "statement1": "Rigor Editorial",
+    "statement2": "Lògica Digital",
+    "statement3": "Criteri Visual",
+    "cta": "Veure projectes",
+    "tagline": "20+ anys construint peces que es llegeixen, interfícies que s'usen."
+  },
+  "about": {
+    "label": "01 / Sobre mi",
+    "title": "Disseny que ve del paper, codi que entén la forma.",
+    "bio": "Vaig començar component pàgines quan Quark XPress era l'estàndard. Avui treballo en React. La disciplina tipogràfica i editorial que vaig aprendre llavors continua sent la meva brúixola quan dissenyo per a pantalla.",
+    "bio2": "Format en desenvolupament MERN a Ironhack. Actualment a PuntZero, on dissenyo i construeixo llocs amb WordPress, Divi i React. Busco equips on el criteri visual i la capacitat tècnica vagin de la mà.",
+    "timeline_label": "Trajectòria"
+  },
+  "work": {
+    "label": "02 / Treball",
+    "title": "Projectes seleccionats",
+    "view": "Veure cas",
+    "repo": "Repositori",
+    "demo": "Demo",
+    "back": "Tornar",
+    "next": "Projecte següent",
+    "prev": "Projecte anterior",
+    "challenge": "El repte",
+    "decisions": "Decisions",
+    "process": "Procés",
+    "result": "Resultat",
+    "stack": "Stack utilitzat",
+    "context": "Context"
+  },
+  "editorial": {
+    "label": "03 / Editorial",
+    "title": "Vint anys de paper.",
+    "description": "Treball editorial seleccionat: llibres, revistes, identitats corporatives. Una disciplina que continua informant cada decisió tipogràfica en pantalla."
+  },
+  "skills": {
+    "label": "04 / Capacitats",
+    "title": "El que porto a un equip.",
+    "design": "Disseny",
+    "frontend": "Frontend",
+    "tools": "Eines"
+  },
+  "contact": {
+    "label": "05 / Contacte",
+    "title": "Parlem.",
+    "description": "Disponible per a projectes de disseny UX/UI i posicions híbrides disseny + frontend. Preferentment Barcelona o remot.",
+    "name": "Nom",
+    "email": "Correu electrònic",
+    "message": "Missatge",
+    "send": "Enviar missatge",
+    "sending": "Enviant...",
+    "success": "Missatge enviat. Responc en 24–48h.",
+    "error": "Alguna cosa ha anat malament. Prova per email directament."
+  },
+  "footer": {
+    "copy": "Oriol Roig",
+    "made": "Dissenyat i codificat a Barcelona."
+  },
+  "notfound": {
+    "title": "Pàgina no trobada.",
+    "back": "Tornar a l'inici"
+  }
+}

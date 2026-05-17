@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Geist+Mono:wght@300;400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode — Natural Parchment */
+    --background: #FAF9F7;
+    --surface: #F2F0EC;
+    --foreground: #1A1A1A;
+    --foreground-muted: #6B6560;
+    --accent: #B5A483;
+    --accent-hover: #8C7B5E;
+    --border: #E0DDD7;
+    --border-subtle: rgba(26,26,26,0.08);
+
+    /* Tokens for Tailwind */
+    --tw-bg: 250 249 247;
+    --tw-surface: 242 240 236;
+    --tw-fg: 26 26 26;
+    --tw-muted: 107 101 96;
+    --tw-accent: 181 164 131;
+    --tw-border: 224 221 215;
+  }
+
+  .dark {
+    /* Dark Mode — Deep Ink */
+    --background: #0A0A0B;
+    --surface: #141416;
+    --foreground: #F0EDE8;
+    --foreground-muted: #8A8480;
+    --accent: #C8B89A;
+    --accent-hover: #D9CBAF;
+    --border: #2A2A2E;
+    --border-subtle: rgba(240,237,232,0.06);
+  }
+
+  * {
+    @apply border-[var(--border)];
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 300;
+    line-height: 1.65;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    overflow-x: hidden;
+  }
+
+  /* Bespoke focus state — Accent gold, 4px offset */
+  *:focus-visible {
+    outline: 1px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 1px;
+  }
+
+  /* Remove default focus for mouse users */
+  *:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
+
+  /* Monospace label class */
+  .label-mono {
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.611rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--foreground-muted);
+  }
+
+  /* Hairline vertical rule */
+  .rule-v {
+    width: 0.5px;
+    background-color: var(--border);
+  }
+
+  /* Hairline horizontal rule */
+  .rule-h {
+    height: 0.5px;
+    background-color: var(--border);
+  }
+
+  /* Selection styling */
+  ::selection {
+    background-color: var(--accent);
+    color: var(--background);
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 3px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--background);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--accent);
+  }
+}
+
+@layer utilities {
+  .bg-base { background-color: var(--background); }
+  .bg-surface { background-color: var(--surface); }
+  .text-base-fg { color: var(--foreground); }
+  .text-muted { color: var(--foreground-muted); }
+  .text-accent { color: var(--accent); }
+  .border-base { border-color: var(--border); }
+  .border-subtle { border-color: var(--border-subtle); }
+
+  /* Display scale */
+  .text-display {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: clamp(3rem, 10vw, 9rem);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+  }
+
+  .text-display-md {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    font-weight: 400;
+    line-height: 1.0;
+    letter-spacing: -0.03em;
+  }
+
+  .text-display-sm {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+
+  /* Transition */
+  .transition-theme {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  }
+
+  /* Reduced motion overrides */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

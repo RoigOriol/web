@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "work": "Work",
+    "editorial": "Editorial",
+    "about": "About",
+    "contact": "Contact",
+    "home": "Home"
+  },
+  "hero": {
+    "role": "Editorial Design · Frontend",
+    "location": "Barcelona",
+    "statement1": "Editorial Rigour",
+    "statement2": "Digital Logic",
+    "statement3": "Visual Craft",
+    "cta": "View projects",
+    "tagline": "20+ years building things meant to be read — and interfaces meant to be used."
+  },
+  "about": {
+    "label": "01 / About",
+    "title": "Design rooted in print, code that understands form.",
+    "bio": "I started laying out pages when Quark XPress was the standard. Today I work in React. The typographic discipline I learned then still guides every screen decision I make.",
+    "bio2": "MERN-trained at Ironhack. Currently at PuntZero, designing and building with WordPress, Divi and React. Looking for teams where visual judgement and technical ability go hand in hand.",
+    "timeline_label": "Timeline"
+  },
+  "work": {
+    "label": "02 / Work",
+    "title": "Selected projects",
+    "view": "View case",
+    "repo": "Repository",
+    "demo": "Live demo",
+    "back": "Back",
+    "next": "Next project",
+    "prev": "Previous project",
+    "challenge": "The challenge",
+    "decisions": "Decisions",
+    "process": "Process",
+    "result": "Result",
+    "stack": "Stack",
+    "context": "Context"
+  },
+  "editorial": {
+    "label": "03 / Editorial",
+    "title": "Twenty years of print.",
+    "description": "Selected editorial work: books, magazines, corporate identities. A discipline that still informs every typographic decision on screen."
+  },
+  "skills": {
+    "label": "04 / Skills",
+    "title": "What I bring to a team.",
+    "design": "Design",
+    "frontend": "Frontend",
+    "tools": "Tools"
+  },
+  "contact": {
+    "label": "05 / Contact",
+    "title": "Let's talk.",
+    "description": "Available for UX/UI design projects and hybrid design + frontend roles. Based in Barcelona, open to remote.",
+    "name": "Name",
+    "email": "Email address",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Message sent. I'll get back to you within 24–48h.",
+    "error": "Something went wrong. Try reaching me directly by email."
+  },
+  "footer": {
+    "copy": "Oriol Roig",
+    "made": "Designed and coded in Barcelona."
+  },
+  "notfound": {
+    "title": "Page not found.",
+    "back": "Back to home"
+  }
+}
